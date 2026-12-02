@@ -27,14 +27,14 @@ export function Navbar({ activeSection }: NavbarProps) {
             </span>
             <span className="truncate text-xs sm:text-sm font-semibold text-[#F4F5F7]">
               {DEVELOPER.name}
-              <span className="hidden sm:inline font-normal text-[#9CA3AF]">
+              <span className="hidden lg:inline font-normal text-[#9CA3AF]">
                 {' '}
                 · {DEVELOPER.shortTitle}
               </span>
             </span>
           </a>
 
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-5">
             <nav className="flex items-center gap-5">
               {NAV_ITEMS.map((item) => {
                 const active = activeSection === item.id;
@@ -42,7 +42,7 @@ export function Navbar({ activeSection }: NavbarProps) {
                   <a
                     key={item.id}
                     href={`#${item.id}`}
-                    className={`relative py-1 text-[13px] font-medium transition ${
+                    className={`relative whitespace-nowrap py-1 text-[13px] font-medium transition ${
                       active
                         ? 'text-[#F4F5F7]'
                         : 'text-[#9CA3AF] hover:text-[#F4F5F7]'
@@ -60,7 +60,7 @@ export function Navbar({ activeSection }: NavbarProps) {
             <a
               href={DEVELOPER.cvPath}
               download="Marwan-Mohamed-CV.pdf"
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#F4F5F7] px-4 py-1.5 text-xs font-semibold text-[#0B0D11] transition hover:bg-white"
+              className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#F4F5F7] px-4 py-1.5 text-xs font-semibold text-[#0B0D11] transition hover:bg-white"
             >
               <Download className="h-3.5 w-3.5" />
               <span>Download CV</span>
