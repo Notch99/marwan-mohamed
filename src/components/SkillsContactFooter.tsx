@@ -63,7 +63,7 @@ export function SkillsContactFooter() {
                 <ul className="mt-4 space-y-2 text-xs sm:text-sm text-[#9CA3AF]">
                   <li className="flex items-start gap-2.5">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#3B82F6]" />
-                    <span>Major: Accounting (Grade: Good)</span>
+                    <span>Major: Accounting</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#3B82F6]" />
